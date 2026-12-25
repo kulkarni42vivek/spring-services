@@ -31,6 +31,7 @@
 		<module>service-discovery-service</module>
 		<module>api-gateway-service</module>
 		<module>rabbitmq-service</module>
+		<module>kafka-producer-service-one</module>
     </modules>
     
     <dependencies>
